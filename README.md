@@ -6,7 +6,7 @@ This project demonstrates an end-to-end SQL Data Warehouse solution, from raw da
 
 ## 🚀 Project Requirements
 
-### Building the Data Warehouse (Data Engineering)
+### Building the Data Warehouse (Data Analyst)
 
 #### Objective
 Develop a centralized SQL Data Warehouse using MySQL to integrate CRM and ERP data for analytical reporting and decision-making.
